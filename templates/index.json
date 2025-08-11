@@ -610,72 +610,6 @@
         "padding-block-start": 0,
         "padding-block-end": 40
       }
-    },
-    "fashion_categories": {
-      "type": "text",
-      "blocks": {
-        "fashion_title": {
-          "type": "text",
-          "settings": {
-            "text": "<h2>女装分类</h2>",
-            "width": "100%",
-            "max_width": "normal",
-            "alignment": "center",
-            "type_preset": "h3",
-            "font": "var(--font-heading--family)",
-            "font_size": "",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
-        "fashion_description": {
-          "type": "text",
-          "settings": {
-            "text": "<p>连衣裙 | 上衣 | 裤装 | 外套 | 配饰</p>",
-            "width": "100%",
-            "max_width": "normal",
-            "alignment": "center",
-            "type_preset": "body",
-            "font": "var(--font-body--family)",
-            "font_size": "",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "fashion_title",
-        "fashion_description"
-      ],
-      "name": "Fashion Categories",
-      "settings": {
-        "section_width": "page-width",
-        "color_scheme": "scheme-2",
-        "padding-block-start": 60,
-        "padding-block-end": 60
-      }
     }
   },
   "order": [
@@ -683,7 +617,6 @@
     "collection_links_Ut4aMz",
     "featured_product_mTUbKC",
     "product_list_UwRqN4",
-    "hero_MVUtj6",
-    "fashion_categories"
+    "hero_MVUtj6"
   ]
 }
