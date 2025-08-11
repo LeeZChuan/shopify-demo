@@ -15,7 +15,7 @@
           "type": "text",
           "name": "t:names.text",
           "settings": {
-            "text": "<h1>The Elements <br/>of Style</h1>",
+            "text": "<h1>优雅女装 <br/>时尚生活</h1>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
@@ -247,7 +247,7 @@
               "type": "_product-list-text",
               "name": "t:names.collection_title",
               "settings": {
-                "text": "<h3>New this season</h3>",
+                "text": "<h3>本季精选女装</h3>",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "center",
@@ -532,7 +532,7 @@
         "text_69C6UJ": {
           "type": "text",
           "settings": {
-            "text": "<h2>Premium materials and<br/>hand-selected finishing touches</h2>",
+            "text": "<h2>精选优质面料<br/>匠心工艺制作</h2>",
             "width": "fit-content",
             "max_width": "none",
             "alignment": "left",
@@ -557,7 +557,7 @@
         "text_hzq6cM": {
           "type": "text",
           "settings": {
-            "text": "<p><a href=\"/collections/all\" title=\"All products\">Shop now</a></p>",
+            "text": "<p><a href=\"/collections/all\" title=\"All products\">立即选购</a></p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "right",
@@ -610,6 +610,72 @@
         "padding-block-start": 0,
         "padding-block-end": 40
       }
+    },
+    "fashion_categories": {
+      "type": "text",
+      "blocks": {
+        "fashion_title": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>女装分类</h2>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "h3",
+            "font": "var(--font-heading--family)",
+            "font_size": "",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "fashion_description": {
+          "type": "text",
+          "settings": {
+            "text": "<p>连衣裙 | 上衣 | 裤装 | 外套 | 配饰</p>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "body",
+            "font": "var(--font-body--family)",
+            "font_size": "",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "fashion_title",
+        "fashion_description"
+      ],
+      "name": "Fashion Categories",
+      "settings": {
+        "section_width": "page-width",
+        "color_scheme": "scheme-2",
+        "padding-block-start": 60,
+        "padding-block-end": 60
+      }
     }
   },
   "order": [
@@ -617,6 +683,7 @@
     "collection_links_Ut4aMz",
     "featured_product_mTUbKC",
     "product_list_UwRqN4",
-    "hero_MVUtj6"
+    "hero_MVUtj6",
+    "fashion_categories"
   ]
 }
