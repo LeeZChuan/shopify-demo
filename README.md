@@ -132,4 +132,9 @@ npx @shopify/cli@latest auth --help
 5. 测试完成后，可以发布主题或创建生产版本
 
 
+## 项目引入
+
+![y引入](./docs/QQ20250811-220606.png)
+
+
 
