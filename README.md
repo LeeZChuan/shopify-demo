@@ -6,6 +6,8 @@
 
 目前我的商店域名：https://5sygss-9a.myshopify.com/
 
+使用shopfiy theme dev启动报错帖子:https://community.shopify.com/t/error-client-network-socket-disconnected-before-secure-tls-connection-was-established/282251?replies_to_post_number=21
+
 ## 环境准备
 
 ### 1. 安装依赖
